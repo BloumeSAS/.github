@@ -59,7 +59,34 @@ async function updateFile(path, table) {
   console.log(`Updated ${path}`);
 }
 
+// profile/README.md is what GitHub actually renders on the org's profile
+// page (github.com/BloumeSAS). It must stay a byte-for-byte mirror of the
+// root README, except asset/script/workflow links which need an extra
+// "../" since it lives one directory deeper.
+function toProfileVariant(content) {
+  return content
+    .replace(/src="assets\//g, 'src="../assets/')
+    .replace(/\(assets\//g, "(../assets/")
+    .replace("(scripts/sync-repos.mjs)", "(../scripts/sync-repos.mjs)")
+    .replace(
+      'href=".github/workflows/update-readme.yml"',
+      'href="../.github/workflows/update-readme.yml"'
+    );
+}
+
+async function syncProfileCopy(rootPath, profilePath) {
+  const content = await readFile(rootPath, "utf8");
+  await writeFile(profilePath, toProfileVariant(content), "utf8");
+  console.log(`Synced ${profilePath}`);
+}
+
 const repos = await fetchPublicRepos();
 const table = renderTable(repos);
-await updateFile(new URL("../README.md", import.meta.url), table);
-await updateFile(new URL("../README_FR.md", import.meta.url), table);
+
+const rootEN = new URL("../README.md", import.meta.url);
+const rootFR = new URL("../README_FR.md", import.meta.url);
+await updateFile(rootEN, table);
+await updateFile(rootFR, table);
+
+await syncProfileCopy(rootEN, new URL("../profile/README.md", import.meta.url));
+await syncProfileCopy(rootFR, new URL("../profile/README_FR.md", import.meta.url));
