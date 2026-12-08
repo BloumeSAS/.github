@@ -1,0 +1,35 @@
+name: update-readme
+
+on:
+  schedule:
+    # Every day at 06:00 UTC
+    - cron: "0 6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  touch-last-updated:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh "last updated" marker
+        run: |
+          STAMP="<!-- last-synced: $(date -u +'%Y-%m-%dT%H:%M:%SZ') -->"
+          for f in README.md README_FR.md; do
+            if grep -q '<!-- last-synced:' "$f"; then
+              sed -i "s|<!-- last-synced:.*-->|$STAMP|" "$f"
+            else
+              printf '\n%s\n' "$STAMP" >> "$f"
+            fi
+          done
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md README_FR.md
+          git diff --cached --quiet || git commit -m "chore: refresh last-synced marker [skip ci]"
+          git push
