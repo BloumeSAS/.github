@@ -2,126 +2,155 @@
 
 [English](README.md) | [Français](README_FR.md)
 
-<br><br>
+<br>
 
-<img src="assets/logo.png" alt="Bloume SAS Logo" width="120">
+<img src="assets/logo.png" alt="Bloume SAS Logo" width="110">
 
 # Bloume SAS
 ### *Next-Gen Software Solutions*
 
-[![Organization](https://img.shields.io/badge/Organization-BloumeSAS-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BloumeSAS)
-[![Status](https://img.shields.io/badge/Status-Innovation_Mode-06b6d4?style=for-the-badge)](https://github.com/BloumeSAS)
-[![Website](https://img.shields.io/badge/Website-bloume.fr-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bloume.fr)
-[![License](https://img.shields.io/badge/License-Proprietary-ef4444?style=for-the-badge)](#)
-[![Last Updated](https://img.shields.io/badge/dynamic/json?color=a855f7&style=for-the-badge&label=Last%20Updated&query=%24.updated_at&url=https%3A%2F%2Fapi.github.com%2Frepos%2FBloumeSAS%2F.github)](https://github.com/BloumeSAS/.github/commits/main)
-
----
+<p>
+  <a href="https://bloume.fr"><img src="https://img.shields.io/badge/🌐_bloume.fr-10b981?style=for-the-badge&logoColor=white" alt="Website"></a>
+  <a href="https://github.com/BloumeSAS"><img src="https://img.shields.io/badge/GitHub-BloumeSAS-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Org"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Status-Innovation_Mode-6366f1?style=for-the-badge" alt="Status"></a>
+</p>
+<p>
+  <a href="https://github.com/BloumeSAS/.github/commits/main"><img src="https://img.shields.io/badge/dynamic/json?color=a855f7&style=flat-square&label=last%20sync&query=%24.updated_at&url=https%3A%2F%2Fapi.github.com%2Frepos%2FBloumeSAS%2F.github" alt="Last Updated"></a>
+  <img src="https://img.shields.io/badge/projects-8-0ea5e9?style=flat-square" alt="Projects">
+  <img src="https://img.shields.io/badge/open_source-3-22c55e?style=flat-square" alt="Open source projects">
+</p>
 
 <p align="center">
   <b>Pioneering the next era of digital infrastructure.</b><br>
-  We design, ship and operate self-hosted platforms for identity, security, communication and growth — from proxy infrastructure to open-source anti-fraud SDKs.
+  We design, ship and operate self-hosted platforms for identity, security, communication and growth.
 </p>
 
 </div>
 
 <br>
 
-## 🧭 Ecosystem Overview
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Project | Description | Stack | Status |
-| :--- | :--- | :--- | :---: |
-| **[Bloume SAS](https://bloume.fr)** | Corporate platform & company website | Next.js 16 · TypeScript · Prisma | 🟢 `Active` |
-| **[BloumeID](#-bloumeid)** | Open-source self-hosted fingerprinting, anti-spoofing & threat intelligence | Next.js 16 · PostgreSQL · Valkey/Redis | 🟢 `Active` |
-| **[UHQ Panel OS](#-uhq-panel-os)** | Open-source self-hosted panel to manage, monitor & resell proxies | NestJS · React/Vite · Prisma · Docker | 🟢 `Active` |
-| **[UHQ.Monster](#-uhqmonster)** | High-performance proxy infrastructure & AI-assisted scraping engine | Next.js · Python (FastAPI/asyncio) · Groq AI | 🟢 `Active` |
-| **UHQ Panel OS Docs** | Official documentation site for UHQ Panel OS | VitePress | 🟢 `Active` |
-| **[BloumeChat](#-bloumechat)** | Real-time chat & community platform with permanent voice channels | Next.js · NestJS · LiveKit | 🟡 `In Progress` |
-| **BloumeMail** | Email-as-a-Service: temp inboxes, aliases, campaigns, mobile app | Next.js 16 · Mailcow · Prisma | 🟢 `Active` |
-| **XAuth (Omega)** | Open-source license & telemetry infrastructure (HWID, AES-GCM, webhooks) | React · Express · TypeScript · MySQL | 🟢 `Active` |
-| **BloumeActu** | AI-driven, multilingual global news platform (autonomous content pipeline) | React · NestJS · Prisma · Groq AI | 🟠 `Early Stage` |
-
+### 🏢 [Bloume SAS](https://bloume.fr)
+Corporate platform & company website.
+<br><br>
+<a href="https://bloume.fr"><img src="https://img.shields.io/badge/🌐_Website-bloume.fr-10b981?style=flat-square"></a>
 <br>
+<img src="https://img.shields.io/badge/Status-Active-22c55e?style=flat-square">
+<img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+<img src="https://img.shields.io/badge/Private-ef4444?style=flat-square">
 
-## ⚙️ Technical Deep Dive
+</td>
+<td width="50%" valign="top">
 
-<details open>
-<summary><b>🪪 BloumeID</b></summary>
+### 🪪 [BloumeID](https://id.bloume.fr)
+Self-hosted fingerprinting, anti-spoofing & threat intelligence. Drop-in alternative to Fingerprint.com / ThumbmarkJS.
+<br><br>
+<a href="https://id.bloume.fr"><img src="https://img.shields.io/badge/🌐_Demo-id.bloume.fr-10b981?style=flat-square"></a>
+<a href="https://github.com/BloumeSAS/BloumeID"><img src="https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
+<a href="https://www.npmjs.com/package/@bloume/id"><img src="https://img.shields.io/badge/SDK-%40bloume%2Fid-cb3837?style=flat-square&logo=npm&logoColor=white"></a>
 <br>
+<img src="https://img.shields.io/badge/Status-Active-22c55e?style=flat-square">
+<img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square">
+<img src="https://img.shields.io/badge/Open_Source-22c55e?style=flat-square">
 
-Open-source, self-hosted alternative to **Fingerprint.com Pro** and **ThumbmarkJS Pro**, without per-request cost or SaaS lock-in.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- **104 deterministic signals & anti-spoof probes**: Canvas 2D, WebGL 1/2, WebGPU, OfflineAudioContext, font fingerprinting, bot/headless detection (Playwright, Puppeteer, Selenium, CDP).
-- **Dual-API compatibility**: drop-in replacement for both `ThumbmarkJS` and `Fingerprint.com` SDKs.
-- **GeoLite2 + CIDR radix trie** (54,000+ ranges): country/city/ASN/VPN/Proxy/Tor/Datacenter resolution in &lt;1ms.
-- **SOC rule engine & HMAC-signed webhooks**: dynamic `allow` / `challenge` / `block` / `flag` rules with anti-SSRF protection.
-- Published SDK: [`@bloume/id`](https://www.npmjs.com/package/@bloume/id) · Admin console with choropleth map, ASN rankings, audit log.
-
-</details>
-
-<details open>
-<summary><b>🛰️ UHQ Panel OS</b></summary>
+### 🛰️ [UHQ Panel OS](https://github.com/BloumeSAS/UHQ-Panel-OS)
+Self-hosted panel to manage, monitor & resell proxies — NestJS API, React admin, built-in TCP proxy engine.
+<br><br>
+<a href="https://github.com/BloumeSAS/UHQ-Panel-OS"><img src="https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
+<a href="https://uhq-panel-os-docs.bloume.fr"><img src="https://img.shields.io/badge/📖_Docs-uhq--panel--os--docs.bloume.fr-0ea5e9?style=flat-square"></a>
+<a href="https://hub.docker.com/r/bloumesas/uhq-panel-os"><img src="https://img.shields.io/badge/Docker_Hub-2496ed?style=flat-square&logo=docker&logoColor=white"></a>
 <br>
+<img src="https://img.shields.io/badge/Status-Active-22c55e?style=flat-square">
+<img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square">
+<img src="https://img.shields.io/badge/Open_Source-22c55e?style=flat-square">
 
-Complete platform for proxy operators, shipped as a single Docker image and released under the **MIT license**.
+</td>
+<td width="50%" valign="top">
 
-- **NestJS REST API** + PostgreSQL/Prisma, **React/Vite/Tailwind** admin panel, built-in **TCP proxy engine** (HTTP + CONNECT).
-- Live dashboard: threads, sessions, pool health and traffic over WebSocket.
-- Quotas, bandwidth/thread limits, expiry, country filters, IP allow-lists, dedicated ports.
-- Add-on system to extend the panel without touching the core.
-- Maintained by Bloume SAS, sponsored by UHQ.Monster. [Docs](https://uhq-panel-os-docs.bloume.fr) · [Changelog](https://github.com/BloumeSAS/UHQ-Panel-OS/blob/main/CHANGELOG.md)
-
-</details>
-
-<details open>
-<summary><b>👾 UHQ.Monster</b></summary>
+### 📖 UHQ Panel OS Docs
+Official documentation site for UHQ Panel OS, built with VitePress.
+<br><br>
+<a href="https://uhq-panel-os-docs.bloume.fr"><img src="https://img.shields.io/badge/🌐_Docs-uhq--panel--os--docs.bloume.fr-0ea5e9?style=flat-square"></a>
+<a href="https://github.com/BloumeSAS/UHQ-Panel-OS-Docs"><img src="https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
 <br>
+<img src="https://img.shields.io/badge/Status-Active-22c55e?style=flat-square">
+<img src="https://img.shields.io/badge/Open_Source-22c55e?style=flat-square">
 
-Robust proxy management ecosystem for high-concurrency scraping, social automation and bot protection.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- **Smart infrastructure**: real-time latency/success-rate routing, sticky sessions, captcha/403 detection, adaptive pool scaling.
-- **AI-powered scraping**: Llama-3 via Groq to extract proxy data from unstructured sources; integrates RedScrape, GeoNode, Webshare, DataImpulse and dozens of public sources.
-- **Real-time monitoring**: live dashboard, per-hostname traffic analytics.
-- Next.js frontend + Python/FastAPI async proxy engine, PostgreSQL via Prisma.
-
-</details>
-
-<details open>
-<summary><b>💬 BloumeChat</b></summary>
+### 👾 [UHQ.Monster](https://uhq.monster)
+High-performance proxy infrastructure & AI-assisted scraping engine (Groq / Llama-3).
+<br><br>
+<a href="https://uhq.monster"><img src="https://img.shields.io/badge/🌐_Website-uhq.monster-10b981?style=flat-square"></a>
 <br>
+<img src="https://img.shields.io/badge/Status-Active-22c55e?style=flat-square">
+<img src="https://img.shields.io/badge/Private-ef4444?style=flat-square">
 
-Real-time communication platform focused on low-latency, always-on voice channels.
+</td>
+<td width="50%" valign="top">
 
-- Permanent voice channels, Discord-style servers/channels, strict i18n and strong typing across the codebase.
-- Security-by-default: input validation, output escaping, Snowflake `publicId`s (internal DB IDs never exposed).
-- Versioned API (`/api/v2/...`), LiveKit-based real-time voice/media layer.
-
-</details>
-
-<details open>
-<summary><b>📧 BloumeMail</b></summary>
+### 💬 [BloumeChat](https://bloume.chat)
+Real-time chat & community platform with permanent, low-latency voice channels.
+<br><br>
+<a href="https://bloume.chat"><img src="https://img.shields.io/badge/🌐_Website-bloume.chat-10b981?style=flat-square"></a>
 <br>
+<img src="https://img.shields.io/badge/Status-In_Progress-eab308?style=flat-square">
+<img src="https://img.shields.io/badge/Private-ef4444?style=flat-square">
 
-- **Infrastructure**: self-hosted Mailcow backend, temporary & alias mailboxes, real mailbox accounts, marketing campaigns.
-- **Clients**: web app (Next.js), public API, Android mobile app, browser extension.
-- **Payments**: Stripe subscriptions & one-time billing, i18n (FR/EN).
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-</details>
-
-<details open>
-<summary><b>🔐 XAuth (Omega)</b></summary>
+### 📧 [BloumeMail](https://bloumemail.com)
+Email-as-a-Service: temp inboxes, aliases, campaigns, mobile app. Mailcow-backed.
+<br><br>
+<a href="https://bloumemail.com"><img src="https://img.shields.io/badge/🌐_Website-bloumemail.com-6366f1?style=flat-square"></a>
 <br>
+<img src="https://img.shields.io/badge/Status-Active-22c55e?style=flat-square">
+<img src="https://img.shields.io/badge/🔒_Private-Employees_%26_partners_only-ef4444?style=flat-square">
 
-Enterprise-grade license & software-telemetry infrastructure: AES-GCM encryption, HWID binding, IP restrictions, HMAC webhooks. Open-sourced core for transparency and auditability (white-labelling/resale strictly prohibited).
+</td>
+<td width="50%" valign="top">
 
-</details>
-
-<details open>
-<summary><b>📰 BloumeActu</b></summary>
+### 🔐 XAuth (Omega)
+Enterprise license & software-telemetry infrastructure (AES-GCM, HWID, HMAC webhooks).
+<br><br>
+<a href="https://xauth.monster"><img src="https://img.shields.io/badge/🌐_Website-xauth.monster-9ca3af?style=flat-square"></a>
+<a href="https://api.xauth.monster"><img src="https://img.shields.io/badge/API-api.xauth.monster-9ca3af?style=flat-square"></a>
 <br>
+<img src="https://img.shields.io/badge/Status-Demo_down-6b7280?style=flat-square">
+<img src="https://img.shields.io/badge/Public_version-Unmaintained-f97316?style=flat-square">
+<img src="https://img.shields.io/badge/Open_Source_Core-22c55e?style=flat-square">
 
-Global, multilingual news platform aggregating, rewriting and publishing articles through an autonomous AI pipeline (Groq), with human oversight limited to moderation and configuration.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-</details>
+### 📰 BloumeActu
+AI-driven, multilingual global news platform with an autonomous content pipeline (Groq).
+<br><br>
+<img src="https://img.shields.io/badge/Status-Early_Stage-f97316?style=flat-square">
+<img src="https://img.shields.io/badge/Docs_only-No_code_yet-6b7280?style=flat-square">
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
 
 <br>
 
@@ -162,7 +191,9 @@ Global, multilingual news platform aggregating, rewriting and publishing article
 
 <br>
 
-<sub>This README reflects the organization's repositories as of their latest commit, and is kept in sync by the <a href=".github/workflows/update-readme.yml">update-readme</a> workflow.</sub>
+<sub>This README is kept in sync by the <a href=".github/workflows/update-readme.yml">update-readme</a> workflow.</sub>
+
+<!-- last-synced: 2026-12-08T00:00:00Z -->
 
 <br>
 
