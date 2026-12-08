@@ -6,11 +6,12 @@
     </linearGradient>
     <clipPath id="clip"><rect width="580" height="190" rx="18"/></clipPath>
   </defs>
+  <style>.bar{animation:barpulse 2.4s ease-in-out infinite;transform-origin:45px 28.5px;}@keyframes barpulse{0%,100%{opacity:1;}50%{opacity:.45;}}</style>
   <g clip-path="url(#clip)">
     <rect width="580" height="190" fill="url(#bg)"/>
   </g>
   <rect x="1" y="1" width="578" height="188" rx="18" fill="none" stroke="#2e2650"/>
-  <rect x="28" y="26" width="34" height="5" rx="2.5" fill="#8b5cf6"/>
+  <rect class="bar" x="28" y="26" width="34" height="5" rx="2.5" fill="#8b5cf6"/>
   <text x="482" y="33" font-size="12" font-weight="700" fill="#4ade80" text-anchor="end">Open source ↗</text>
   <text x="28" y="64" font-size="22" font-weight="800" fill="#f1f5f9">🪪 BloumeID</text>
   <text x="28" y="92" font-size="14" fill="#cbd5e1">Fingerprinting, anti-spoofing &amp; threat intel</text>
